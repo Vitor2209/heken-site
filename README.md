@@ -124,7 +124,7 @@ ZC2-Landing/
 
 ## 🚀 Live Preview
 
-(Add live link here after deployment)
+https://vitor2209.github.io/heken-site
 
 ---
 
